@@ -1,0 +1,10 @@
+
+{"question":"Payment deducted but no order confirmation","expected_source":"payment_policy.md"}
+{"question":"When will my approved refund arrive?","expected_source":"refund_policy.md"}
+{"question":"My delivery tracking has not updated","expected_source":"delivery_policy.md"}
+{"question":"My item arrived broken","expected_source":"returns_policy.md"}
+{"question":"I cannot reset my password","expected_source":"account_policy.md"}
+{"question":"How do I cancel a subscription?","expected_source":"subscription_policy.md"}
+
+
+
